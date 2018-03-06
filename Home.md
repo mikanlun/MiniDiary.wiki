@@ -1,2 +1,2 @@
 # MiniDiary
-![minidiary](https://user-images.githubusercontent.com/36429862/37021975-d1144c86-2164-11e8-8a68-a9f7b9c250d0.png)
+![minidiary](https://user-images.githubusercontent.com/36429862/37025033-f027b0fa-216d-11e8-8f9e-f958c491c018.png)
